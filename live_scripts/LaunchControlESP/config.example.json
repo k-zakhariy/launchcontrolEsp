@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to config.json (next to this file) and edit. Every key is optional; see DEFAULTS in launchcontrol_esp.py.",
+  "serial_port": "",
+  "focus_device": false,
+  "debug": false,
+  "toggle_macro_suffixes": [" On"],
+  "display_range": [
+    {"where": "Piano", "device": "Reverb", "param": "Dry/Wet", "min": 0.0, "max": 0.5},
+    {"where": "Main", "device": null, "param": "Track Volume", "max": "-6 dB"}
+  ]
+}

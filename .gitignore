@@ -1,0 +1,11 @@
+.DS_Store
+# PlatformIO / editors
+.pio/
+.vscode/
+esp_display/preview/build/
+esp_display/preview/screens.png
+# Python
+__pycache__/
+*.pyc
+# your own settings; config.example.json is the template
+live_scripts/LaunchControlESP/config.json
