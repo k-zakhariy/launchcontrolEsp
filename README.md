@@ -1,5 +1,7 @@
 # LaunchControl ESP
 
+**English** | [Українська](README.uk.md)
+
 A small screen for the **Novation Launch Control XL 3** and Ableton Live. Turn a knob and it shows
 which parameter you are changing and its value. When nothing moves, it shows the song (scene) that
 is playing and the beat.
